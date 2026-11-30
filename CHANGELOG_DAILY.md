@@ -1,6 +1,6 @@
 ## Change Summary
 
-**Date:** 2026-11-29 08:29 UTC
+**Date:** 2026-11-30 09:39 UTC
 
 ### Changed files
 CHANGELOG_DAILY.md
@@ -9,9 +9,9 @@ data/source-watch.ts
 data/verified-game-data.ts
 
 ### Data changes
- data/patch-notes.ts        | 29 +++++++++--------------------
- data/source-watch.ts       | 36 ++++++++++++++++++------------------
+ data/patch-notes.ts        | 29 ++++++++++++++++++++---------
+ data/source-watch.ts       | 34 +++++++++++++++++-----------------
  data/verified-game-data.ts |  2 +-
- 3 files changed, 28 insertions(+), 39 deletions(-)
+ 3 files changed, 38 insertions(+), 27 deletions(-)
 
 Build: passed
