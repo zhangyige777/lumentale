@@ -9,10 +9,10 @@ export const sourceWatch = [
     "use": "Release status, official description, tags, and store metadata.",
     "ok": true,
     "status": 200,
-    "checkedAt": "2026-12-15T20:07:00.444Z",
-    "responseMs": 501,
-    "contentLength": 124519,
-    "hash": "68604aa6f24c52d622a05f5314677b868e909899350741300e9a3962102b8784",
+    "checkedAt": "2026-12-16T12:10:46.459Z",
+    "responseMs": 412,
+    "contentLength": 127860,
+    "hash": "f4c241aa9e44c37b26d3fee021b52a9313c4f81ae50a0c69f9fbce9d46889c1e",
     "changed": true
   },
   {
@@ -22,10 +22,10 @@ export const sourceWatch = [
     "use": "Official news, starters, evolutions, systems, and patch notes.",
     "ok": true,
     "status": 200,
-    "checkedAt": "2026-12-15T20:07:00.897Z",
-    "responseMs": 453,
+    "checkedAt": "2026-12-16T12:10:46.824Z",
+    "responseMs": 365,
     "contentLength": 112607,
-    "hash": "52dbeff523b3ea4c4d1ccba1051fdfcbc4d2663f72f3fd5934e37f1cda2fd4bf",
+    "hash": "e78f5df9ab9b4b0aeed60c212e35849d0abfa30424cd3398721940b3253aefd7",
     "changed": true
   },
   {
@@ -35,8 +35,8 @@ export const sourceWatch = [
     "use": "Official Animon list and facts when visible.",
     "ok": true,
     "status": 200,
-    "checkedAt": "2026-12-15T20:07:01.657Z",
-    "responseMs": 760,
+    "checkedAt": "2026-12-16T12:10:47.493Z",
+    "responseMs": 669,
     "contentLength": 26643,
     "hash": "f0ab0812f7152f8a842ed9438e4e02bb3b9e3c9784fcfe418d9d9a66017bc050",
     "changed": false
@@ -48,8 +48,8 @@ export const sourceWatch = [
     "use": "Official site overview, game description, and feature list.",
     "ok": true,
     "status": 200,
-    "checkedAt": "2026-12-15T20:07:01.797Z",
-    "responseMs": 140,
+    "checkedAt": "2026-12-16T12:10:47.625Z",
+    "responseMs": 132,
     "contentLength": 59655,
     "hash": "8ce5e0828d24dfaae6057e1aab5c1c2e45d46a64df74306d80e1eee68e49517a",
     "changed": false
@@ -61,8 +61,8 @@ export const sourceWatch = [
     "use": "Lead source only unless the page explicitly lists verifiable data.",
     "ok": true,
     "status": 202,
-    "checkedAt": "2026-12-15T20:07:01.910Z",
-    "responseMs": 113,
+    "checkedAt": "2026-12-16T12:10:47.711Z",
+    "responseMs": 86,
     "contentLength": 0,
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "changed": false
@@ -74,10 +74,10 @@ export const sourceWatch = [
     "use": "Community Animon index. Lead source for name verification.",
     "ok": false,
     "status": 403,
-    "checkedAt": "2026-12-15T20:07:02.112Z",
-    "responseMs": 202,
+    "checkedAt": "2026-12-16T12:10:47.769Z",
+    "responseMs": 58,
     "contentLength": 1460,
-    "hash": "d6153e2a2270c2e9a198b350d7857306661039aead0b218fdc1238d316b4ec27",
+    "hash": "1e3b55ec0051fd6320ef17e9c074c91cf6c1247ebb6a1295daf78e5f7d08606e",
     "changed": true
   },
   {
@@ -87,8 +87,8 @@ export const sourceWatch = [
     "use": "Lead source only; never official confirmation by itself.",
     "ok": false,
     "status": 403,
-    "checkedAt": "2026-12-15T20:07:02.223Z",
-    "responseMs": 111,
+    "checkedAt": "2026-12-16T12:10:47.869Z",
+    "responseMs": 100,
     "contentLength": 88859,
     "hash": "b046ca2fdfe3cbd728e609fa21398a1da56349bffa1bf0725182381b8aacfae9",
     "changed": false
@@ -96,5 +96,5 @@ export const sourceWatch = [
 ] as const
 
 export function getLastSourceCheckDate(): string {
-  return 'December 15, 2026'
+  return 'December 16, 2026'
 }
